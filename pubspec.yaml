@@ -1,0 +1,26 @@
+name: digital_newspaper_assignment
+description: Digital Newspaper & Classified Advertisement Flutter assignment.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  freezed_annotation: ^3.1.0
+  equatable: ^2.0.7
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.7.1
+  freezed: ^3.1.0
+
+flutter:
+  uses-material-design: true
